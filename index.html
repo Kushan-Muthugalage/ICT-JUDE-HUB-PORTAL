@@ -26,9 +26,6 @@
 
 
 
-
-
-
 <div id="customAlert"></div>
 
  
@@ -198,8 +195,6 @@
     </div>
     <button onclick="handleLogout()" class="btn-reg" style="background: #dc2626;">Log Out</button>
 </div>
-
-
 
 
 
@@ -792,8 +787,6 @@ document.addEventListener('DOMContentLoaded', renderReviewsWall);
 
 
 
-
-
 <script>
   // 1. Groq API Key
   const GROQ_API_KEY = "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";
@@ -868,8 +861,6 @@ function handleRateLimitCountdown(botDiv, waitSeconds = 30) {
 
 
 
-  
-  // Main Send Message Function
   async function sendMessage() {
     const inputField = document.getElementById("userInput");
     const sendBtn = document.querySelector(".chat-input button");
@@ -961,8 +952,6 @@ function handleRateLimitCountdown(botDiv, waitSeconds = 30) {
   }
 
 
-
-
   // Helper Function
   function appendMessage(text, sender) {
     const chatMessages = document.getElementById("chatMessages");
@@ -1008,10 +997,7 @@ function startTypewriter(botDiv) {
 
   }
 
-// ❌ වැරදි ක්‍රමය (මේකෙන් තමයි ** සහ - දිගටම පේන්නේ):
-// element.innerText = formatAIResponseToHTML(rawText); 
 
-//  නිවැරදි ක්‍රමය (.innerHTML භාවිතය):
 let targetElement = document.getElementById('ඔයාගේ-container-id-එක'); // text එක වැටෙන Element එක
 
 // 1. Text එක පිරිසිදු HTML එකක් බවට හරවන Function එක
@@ -1061,13 +1047,7 @@ if (targetElement) {
 
 
 
-
 </script>
-
-
-
-
-
 
 
 
@@ -1268,8 +1248,6 @@ document.addEventListener('click', function(event) {
     }
 });
 </script>
-
-
 
 
 </body>
